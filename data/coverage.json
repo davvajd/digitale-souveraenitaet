@@ -1,0 +1,416 @@
+{
+  "paper": "LiMux_SH_Hintergrundpaper_Endfassung_geprueft.docx",
+  "note": "Zuordnung jeder fachlichen Sektion und Tabelle des Papers zu mindestens einem Deep Dive. Q-IDs je Sektion werden in scripts/validate-content.ts gegen docs/paper.md geprüft.",
+  "sections": [
+    {
+      "paper": "E",
+      "title": "Einleitung",
+      "topics": [
+        "forschungsfrage",
+        "marktanalyse-edps",
+        "methodik"
+      ],
+      "view": "why"
+    },
+    {
+      "paper": "1.1",
+      "title": "Selbstbestimmung statt vollständiger Autarkie",
+      "topics": [
+        "souveraenitaet"
+      ],
+      "view": "why"
+    },
+    {
+      "paper": "1.2",
+      "title": "Geopolitische und rechtliche Gründe",
+      "topics": [
+        "marktanalyse-edps"
+      ],
+      "view": "why"
+    },
+    {
+      "paper": "1.3",
+      "title": "Ökonomische und technologische Gründe",
+      "topics": [
+        "lock-in"
+      ],
+      "view": "why"
+    },
+    {
+      "paper": "1.4",
+      "title": "Open Source als Instrument der Souveränität",
+      "topics": [
+        "open-source"
+      ],
+      "view": "why"
+    },
+    {
+      "paper": "1.5",
+      "title": "Sicherheit, Datenhoheit und gesellschaftlicher Nutzen",
+      "topics": [
+        "sicherheit-daten"
+      ],
+      "view": "why"
+    },
+    {
+      "paper": "1.6",
+      "title": "Grenzen des Lösungsansatzes",
+      "topics": [
+        "grenzen-tco"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "2.1",
+      "title": "LiMux: Die Vision",
+      "topics": [
+        "limux-vision",
+        "limux-steckbrief"
+      ],
+      "view": "projects"
+    },
+    {
+      "paper": "2.2",
+      "title": "LiMux: Die Transformation",
+      "topics": [
+        "limux-vision",
+        "limux-steckbrief"
+      ],
+      "view": "projects"
+    },
+    {
+      "paper": "2.3",
+      "title": "LiMux: Die Erfolge",
+      "topics": [
+        "limux-erfolge",
+        "limux-steckbrief"
+      ],
+      "view": "achievements"
+    },
+    {
+      "paper": "2.4",
+      "title": "LiMux: Die Schwierigkeiten",
+      "topics": [
+        "limux-probleme",
+        "limux-steckbrief"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "2.5",
+      "title": "LiMux: Die Kehrtwende",
+      "topics": [
+        "limux-kehrtwende",
+        "limux-steckbrief"
+      ],
+      "view": "projects"
+    },
+    {
+      "paper": "2.6",
+      "title": "LiMux: Bewertung des Scheiterns",
+      "topics": [
+        "limux-kehrtwende"
+      ],
+      "view": "projects"
+    },
+    {
+      "paper": "3.1",
+      "title": "SH: Die Vision",
+      "topics": [
+        "sh-strategie",
+        "sh-steckbrief"
+      ],
+      "view": "projects"
+    },
+    {
+      "paper": "3.2",
+      "title": "SH: Die Transformation",
+      "topics": [
+        "sh-architektur",
+        "sh-steckbrief"
+      ],
+      "view": "achievements"
+    },
+    {
+      "paper": "3.3",
+      "title": "SH: Die technische Architektur",
+      "topics": [
+        "sh-architektur"
+      ],
+      "view": "achievements"
+    },
+    {
+      "paper": "3.4",
+      "title": "SH: Die bisherigen Erfolge",
+      "topics": [
+        "sh-meilensteine"
+      ],
+      "view": "achievements"
+    },
+    {
+      "paper": "3.5",
+      "title": "SH: Wirtschaftlichkeit",
+      "topics": [
+        "sh-kosten"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "3.6",
+      "title": "SH: Die bisherigen Probleme",
+      "topics": [
+        "sh-vorfaelle",
+        "sh-befragung"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "3.7",
+      "title": "SH: Der weitere Weg",
+      "topics": [
+        "sh-weiterer-weg"
+      ],
+      "view": "projects"
+    },
+    {
+      "paper": "4",
+      "title": "Vergleich: Einleitung",
+      "topics": [
+        "vergleich",
+        "methodik"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "4.1",
+      "title": "Politische Unterstützung",
+      "topics": [
+        "dim-politik"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "4.2",
+      "title": "Organisationsstruktur und IT-Governance",
+      "topics": [
+        "dim-governance"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "4.3",
+      "title": "Migrationsstrategie und operative Sicherheit",
+      "topics": [
+        "dim-migration"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "4.4",
+      "title": "Technische Architektur",
+      "topics": [
+        "dim-architektur"
+      ],
+      "view": "achievements"
+    },
+    {
+      "paper": "4.5",
+      "title": "Fachverfahren und Kompatibilität",
+      "topics": [
+        "dim-fachverfahren"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "4.6",
+      "title": "Change-Management und Akzeptanz",
+      "topics": [
+        "dim-change"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "4.7",
+      "title": "Wirtschaftlichkeit und strategischer Nutzwert",
+      "topics": [
+        "dim-wirtschaftlichkeit"
+      ],
+      "view": "challenges"
+    },
+    {
+      "paper": "4.8",
+      "title": "Kooperation, Nachnutzung, Verstetigung",
+      "topics": [
+        "dim-kooperation"
+      ],
+      "view": "achievements"
+    },
+    {
+      "paper": "4.9",
+      "title": "Drei Ebenen des Transformationserfolgs",
+      "topics": [
+        "vergleich",
+        "erfolgsebenen"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "5",
+      "title": "Die sechs Erfolgsprinzipien",
+      "topics": [
+        "prinzipien"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "5.1",
+      "title": "Einordnung nach Funktion",
+      "topics": [
+        "prinzipien"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "6",
+      "title": "Digital Sovereignty Blueprint",
+      "topics": [
+        "blueprint"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "6.1",
+      "title": "Fünf Phasen",
+      "topics": [
+        "blueprint",
+        "phase-assess",
+        "phase-design",
+        "phase-validate",
+        "phase-transform",
+        "phase-sustain"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "6.2",
+      "title": "Entscheidungslogik",
+      "topics": [
+        "gates"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "6.3",
+      "title": "Erfolgsmessung",
+      "topics": [
+        "erfolgsmessung"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "6.4",
+      "title": "Rückbindung an die Fallstudien",
+      "topics": [
+        "rueckbindung"
+      ],
+      "view": "way-forward"
+    },
+    {
+      "paper": "F",
+      "title": "Fazit",
+      "topics": [
+        "fazit",
+        "methodik"
+      ],
+      "view": "takeaways"
+    },
+    {
+      "paper": "L",
+      "title": "Literaturverzeichnis",
+      "topics": [],
+      "view": "sources"
+    }
+  ],
+  "tables": [
+    {
+      "paper": "3.3",
+      "title": "Sechs Projektsäulen",
+      "topic": "sh-architektur"
+    },
+    {
+      "paper": "4.5",
+      "title": "Entscheidungssystematik Fachverfahren",
+      "topic": "dim-fachverfahren"
+    },
+    {
+      "paper": "4.7",
+      "title": "Fünfjahres-Prognose München",
+      "topic": "dim-wirtschaftlichkeit"
+    },
+    {
+      "paper": "4.7",
+      "title": "Kennzahlen Schleswig-Holstein",
+      "topic": "dim-wirtschaftlichkeit"
+    },
+    {
+      "paper": "4.9",
+      "title": "Zusammenführung der Dimensionen",
+      "topic": "vergleich"
+    },
+    {
+      "paper": "4.9",
+      "title": "Drei Erfolgsebenen",
+      "topic": "erfolgsebenen"
+    },
+    {
+      "paper": "5",
+      "title": "Prinzipien, Dos und Don’ts",
+      "topic": "prinzipien"
+    },
+    {
+      "paper": "5.1",
+      "title": "Funktionale Kategorien",
+      "topic": "prinzipien"
+    },
+    {
+      "paper": "6.1",
+      "title": "Phase ASSESS",
+      "topic": "phase-assess"
+    },
+    {
+      "paper": "6.1",
+      "title": "Phase DESIGN",
+      "topic": "phase-design"
+    },
+    {
+      "paper": "6.1",
+      "title": "Phase VALIDATE",
+      "topic": "phase-validate"
+    },
+    {
+      "paper": "6.1",
+      "title": "Phase TRANSFORM",
+      "topic": "phase-transform"
+    },
+    {
+      "paper": "6.1",
+      "title": "Phase SUSTAIN",
+      "topic": "phase-sustain"
+    },
+    {
+      "paper": "6.2",
+      "title": "Entscheidungen und Konsequenzen",
+      "topic": "gates"
+    },
+    {
+      "paper": "6.3",
+      "title": "Indikatoren je Erfolgsebene",
+      "topic": "erfolgsmessung"
+    },
+    {
+      "paper": "6.4",
+      "title": "Beobachtung und Konsequenz",
+      "topic": "rueckbindung"
+    }
+  ]
+}

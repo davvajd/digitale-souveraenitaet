@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "language": "de-DE",
+  "sourceBasis": "LiMux_SH_Hintergrundpaper_Endfassung_geprueft.docx – Literaturverzeichnis",
+  "researchAsOf": "2026-12-17",
+  "citationPolicy": "APA-7-orientierte Autor-Jahr-Kurzbelege; deutsche Schreibweise o. D.; Jahresbuchstaben für gleichlautende Autor-Jahr-Kombinationen in dieser Registry konsistent neu vergeben. Q-IDs bleiben identisch zur Word-Endfassung. Die Vollbelege sind aus der Endfassung übernommen und leicht vereinheitlicht, keine unabhängig geprüfte oder vollständig APA-7-formatierte Neu-Bibliografie. Bei Abkürzungen den ausgeschriebenen firstCitation bei erster Nennung oder im Quellen-Popover verwenden. Seitenzahlen stehen am konkreten Beleg, nicht am allgemeinen Kurzbeleg. URLs aus dem Paper; Trackingparameter entfernt, Funktions-/Versionsparameter und PDF-Seitenanker erhalten. Erreichbarkeit nicht erneut live geprüft.",
+  "sourceCount": 58,
+  "sources": [
+    {
+      "id": "Q01",
+      "category": "Grundlagen und Risiken",
+      "reference": "PwC Strategy& (Germany) GmbH. (2019). Strategische Marktanalyse zur Reduzierung von Abhängigkeiten von einzelnen Software-Anbietern. Abschlussbericht im Auftrag des BMI.",
+      "urls": [
+        "https://www.strategyand.pwc.com/de/de/branchen/oeffentlicher-sektor/strategyand-reduzierung-abhaengigkeiten-software-anbieter.pdf"
+      ],
+      "shortCitation": "(PwC Strategy& (Germany) GmbH, 2019)",
+      "note": ""
+    },
+    {
+      "id": "Q02",
+      "category": "Grundlagen und Risiken",
+      "reference": "European Data Protection Supervisor (EDPS). (2024, 11. März). European Commission’s use of Microsoft 365 infringes data protection law for EU institutions and bodies.",
+      "urls": [
+        "https://www.edps.europa.eu/system/files/2024-03/EDPS-2024-05-European-Commission_s-use-of-M365-infringes-data-protection-rules-for-EU-institutions-and-bodies_EN.pdf"
+      ],
+      "shortCitation": "(EDPS, 2024)",
+      "firstCitation": "(European Data Protection Supervisor [EDPS], 2024)",
+      "note": ""
+    },
+    {
+      "id": "Q03",
+      "category": "Grundlagen und Risiken",
+      "reference": "European Data Protection Supervisor (EDPS). (2025, 28. Juli). European Commission brings use of Microsoft 365 into compliance with data protection rules for EU institutions and bodies. [Pressemitteilung; ergänzend Zusammenfassung der isländischen Datenschutzbehörde].",
+      "urls": [
+        "https://www.edps.europa.eu/system/files/2025-07/2025-07-28_Press-Release_EDPS_Microsoft_EC_in_compliance_EN.pdf"
+      ],
+      "shortCitation": "(EDPS, 2025)",
+      "firstCitation": "(European Data Protection Supervisor [EDPS], 2025)",
+      "note": "Korrekturmaßnahmen 2025 beachten; kein Beleg für ein tatsächliches Datenleck."
+    },
+    {
+      "id": "Q04",
+      "category": "Grundlagen und Risiken",
+      "reference": "IT-Planungsrat. (2021). Strategie zur Stärkung der Digitalen Souveränität für die IT der Öffentlichen Verwaltung (Version 1.0; Beschluss 2021/09). FITKO.",
+      "urls": [
+        "https://www.it-planungsrat.de/fileadmin/beschluesse/2021/Beschluss2021-09_Strategie_zur_Staerkung_der_digitalen_Souveraenitaet.pdf"
+      ],
+      "shortCitation": "(IT-Planungsrat, 2021)",
+      "note": ""
+    },
+    {
+      "id": "Q05",
+      "category": "Grundlagen und Risiken",
+      "reference": "Europäische Kommission. (2021). Study about the impact of open source software and hardware on technological independence, competitiveness and innovation in the EU economy. [Studienübersicht, nicht vollständige Auswertung].",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/library/study-about-impact-open-source-software-and-hardware-technological-independence-competitiveness-and"
+      ],
+      "shortCitation": "(Europäische Kommission, 2021)",
+      "note": "Im Paper anhand der Studienübersicht ausgewertet, nicht als Volltextauswertung."
+    },
+    {
+      "id": "Q28",
+      "category": "Grundlagen und Risiken",
+      "reference": "Free Software Foundation Europe (FSFE). (o. D.). What is Free Software. Abschnitt The Four Freedoms.",
+      "urls": [
+        "https://fsfe.org/freesoftware/"
+      ],
+      "shortCitation": "(FSFE, o. D.)",
+      "firstCitation": "(Free Software Foundation Europe [FSFE], o. D.)",
+      "note": ""
+    },
+    {
+      "id": "Q29",
+      "category": "Grundlagen und Risiken",
+      "reference": "Open Source Initiative (OSI). (2007). The Open Source Definition (Version 1.9; Webseite aktualisiert 2024).",
+      "urls": [
+        "https://opensource.org/osd"
+      ],
+      "shortCitation": "(OSI, 2007)",
+      "firstCitation": "(Open Source Initiative [OSI], 2007)",
+      "note": ""
+    },
+    {
+      "id": "Q30",
+      "category": "Grundlagen und Risiken",
+      "reference": "Apache Logging Services. (o. D.). Security. Abschnitt CVE-2021-44228.",
+      "urls": [
+        "https://logging.apache.org/security.html"
+      ],
+      "shortCitation": "(Apache Logging Services, o. D.)",
+      "note": ""
+    },
+    {
+      "id": "Q06",
+      "category": "Fallstudie München",
+      "reference": "Adach, O. (2024, 31. Januar). Munich’s long history with open source in public administration. European Commission, Open Source Observatory.",
+      "urls": [
+        "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/document/munichs-long-history-open-source-public-administration"
+      ],
+      "shortCitation": "(Adach, 2024)",
+      "note": "Retrospektive EU-Fallstudie; nicht durchgängig im Volltext unabhängig überprüft. Kostenangaben widersprüchlich; nicht als Beleg eines Linux-Kostenvorteils nutzen."
+    },
+    {
+      "id": "Q07a",
+      "category": "Fallstudie München",
+      "reference": "Gerloff, K. (2008, 22. August). Declaration of independence: The LiMux project in Munich. European Commission, Open Source Observatory.",
+      "urls": [
+        "https://interoperable-europe.ec.europa.eu/de/node/135077"
+      ],
+      "shortCitation": "(Gerloff, 2008)",
+      "note": "Historische Fallstudie; nicht durchgängig im Volltext unabhängig überprüft."
+    },
+    {
+      "id": "Q08",
+      "category": "Fallstudie München",
+      "reference": "Landeshauptstadt München. (2017a). Ausplanung des IT-Gutachtens zur Neuorganisation der städtischen Informations- und Telekommunikationstechnik. Sitzungsvorlage 14-20/V09983. [Dokumentenverzeichnis bei München Transparent].",
+      "urls": [
+        "https://www.muenchen-transparent.de/antraege/4642491"
+      ],
+      "shortCitation": "(Landeshauptstadt München, 2017a)",
+      "note": "Dokumentenverzeichnis, nicht mit einer vollständigen Auswertung sämtlicher Anlagen gleichsetzen."
+    },
+    {
+      "id": "Q08b",
+      "category": "Fallstudie München",
+      "reference": "Landeshauptstadt München. (2017b, 24. November). Stadtrat beschließt Neuorganisation der städtischen IT. Rathaus Umschau (Ausgabe 223), S. 3–4.",
+      "urls": [
+        "https://ru.muenchen.de/pdf/2017/ru-2017-11-24.pdf#page=3"
+      ],
+      "shortCitation": "(Landeshauptstadt München, 2017b)",
+      "note": ""
+    },
+    {
+      "id": "Q09",
+      "category": "Fallstudie München",
+      "reference": "Dobusch, L. (2008b). Migration discourse structures: Escaping Microsoft’s desktop path. In B. Russo, E. Damiani, S. A. Hissam, B. Lundell & G. Succi (Hrsg.), Open Source Development, Communities and Quality (S. 223–235). Springer.",
+      "urls": [
+        "https://dl.ifip.org/db/conf/oss/oss2008/Dobusch08.pdf"
+      ],
+      "shortCitation": "(Dobusch, 2008b)",
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft."
+    },
+    {
+      "id": "Q10",
+      "category": "Fallstudie München",
+      "reference": "Landeshauptstadt München. (2014, 16. Oktober). Rathaus Umschau (Ausgabe 196), S. 21, 25. Antworten auf Stadtratsanfragen.",
+      "urls": [
+        "https://ru.muenchen.de/pdf/2014/ru-2014-10-16.pdf"
+      ],
+      "shortCitation": "(Landeshauptstadt München, 2014)",
+      "note": ""
+    },
+    {
+      "id": "Q10a",
+      "category": "Fallstudie München",
+      "reference": "Landeshauptstadt München. (2013, 12. Dezember). LiMux Projektabschluss: Software-Evolution hat sich bewährt. Rathaus Umschau (Ausgabe 237), S. 4–5.",
+      "urls": [
+        "https://info.muenchen.de/pia/Archiv/RathausUmschauArchiv/2013/237.pdf"
+      ],
+      "shortCitation": "(Landeshauptstadt München, 2013)",
+      "note": ""
+    },
+    {
+      "id": "Q11",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2025a, 3. April). Open-Source-Strategie. [Übersicht zur Open Innovation und Open Source Strategie, November 2024].",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Projekt/open-source-strategie"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2025a)",
+      "note": ""
+    },
+    {
+      "id": "Q12",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2025b, 16. Mai). Der moderne Verwaltungsarbeitsplatz.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Projekt/verwaltungsarbeitsplatz"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2025b)",
+      "note": ""
+    },
+    {
+      "id": "Q26",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2025c, 25. Juni). Land startet eigenes Open Source Program Office.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/250625_open-source-program-office"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2025c)",
+      "note": ""
+    },
+    {
+      "id": "Q16",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2025d, 6. Oktober). Mailsystem der Landesverwaltung komplett auf Open Source umgestellt.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/251006_cds_ox"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2025d)",
+      "note": ""
+    },
+    {
+      "id": "Q14",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2025e, 4. Dezember). Digitale Souveränität ist möglich und wirtschaftlich.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2025/IV/251204_cds_digitale_souveraenitaet"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2025e)",
+      "note": "Landesmeldung; Zeitraum der Lizenzersparnis dort nicht explizit angegeben."
+    },
+    {
+      "id": "Q13",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Schleswig-Holsteinischer Landtag. (2025d, 21. Oktober). Kosten für die Umstellung auf Open Source. Kleine Anfrage und Antwort der Landesregierung (Drucksache 20/3678), insbesondere S. 1–3, 5.",
+      "urls": [
+        "https://www.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03678.pdf",
+        "https://e-lissh.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03678.pdf"
+      ],
+      "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025d)",
+      "note": "Parlamentarische Antwort; 4.023.800 € sind spezifische Ausgaben, keine Gesamtkosten. Langfristige Einsparung ist eine Wirtschaftlichkeitshypothese."
+    },
+    {
+      "id": "Q15",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2026f, 19. September). Staatskanzlei nutzt Linux – nächster Meilenstein auf dem Weg zur digitalen Unabhängigkeit.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260919_cds_linux_stk"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026f)",
+      "note": "Mehr als 200 Beschäftigte und rund 20 Arbeitsplätze beziehen sich auf die Staatskanzlei, nicht das Land insgesamt."
+    },
+    {
+      "id": "Q21",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2026c, 7. Juli). Land löst Microsoft Access ab: Für offene Lösungen und moderne Fachverfahren in Schleswig-Holstein.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260707_abloesung_microsoft_access"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026c)",
+      "note": ""
+    },
+    {
+      "id": "Q21a",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Land Schleswig-Holstein. (2026d, 11. August). Land stellt Telefonie auf moderne Open-Source-Lösung OSKAR um.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260811_viakom_cds"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026d)",
+      "note": ""
+    },
+    {
+      "id": "Q17",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "OpenCoDE. (o. D.). Schleswig-Holstein [GitLab-Gruppenübersicht].",
+      "urls": [
+        "https://gitlab.opencode.de/sh"
+      ],
+      "shortCitation": "(OpenCoDE, o. D.)",
+      "note": "Gruppenübersicht; kein Nachweis vollständiger interner Entwicklung oder tatsächlicher Nachnutzung."
+    },
+    {
+      "id": "Q27",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Dataport. (2025, 7. August). Fehler bei E-Mail-Migration: Dataport arbeitet an Wiederherstellung der Arbeitsfähigkeit.",
+      "urls": [
+        "https://www.dataport.de/pressemitteilung/fehler-bei-e-mail-migration-dataport-arbeitet-an-wiederherstellung-der-arbeitsfaehigkeit/"
+      ],
+      "shortCitation": "(Dataport, 2025)",
+      "note": ""
+    },
+    {
+      "id": "Q19a",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Schmidt, A. (2025, 8. Oktober; aktualisierter Stand). Open Source beim Land kommt voran – weiter Kritik von der Justiz. NDR.",
+      "urls": [
+        "https://www.ndr.de/nachrichten/schleswig-holstein/open-source-beim-land-kommt-voran-weiter-kritik-von-der-justiz,opensource-118.html"
+      ],
+      "shortCitation": "(Schmidt, 2025)",
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft."
+    },
+    {
+      "id": "Q31",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Gewerkschaft der Polizei Schleswig-Holstein (GdP). (2025, 14. August). Digitalstrategie sorgt für Umsetzungschaos.",
+      "urls": [
+        "https://www.gdp.de/schleswig-holstein/de/stories/2025/08/digitalstrategie-sorgt-fuer-umsetzungschaos"
+      ],
+      "shortCitation": "(Gewerkschaft der Polizei Schleswig-Holstein, 2025)",
+      "note": "Datum aus der Endfassung übernommen (14. August 2025); im früheren Faktencheck abweichende Angabe, keine erneute Verifikation bei der Registry-Erstellung. GdP-Aussagen als solche kennzeichnen."
+    },
+    {
+      "id": "Q32",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Bickel, J. (2025, 4. Dezember). Schleswig-Holstein spart Millionen durch Microsoft-Ausstieg. Kieler Nachrichten.",
+      "urls": [
+        "https://www.kn-online.de/schleswig-holstein/open-source-statt-microsoft-schleswig-holstein-spart-millionen-G7SUXTH42BBE3FGJC7VQQU4LTA.html"
+      ],
+      "shortCitation": "(Bickel, 2025)",
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft; zeitliche Einordnung der Lizenzersparnis als Medienangabe."
+    },
+    {
+      "id": "Q33",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "OpenTalk. (2026, 3. November). How open source is being accepted in Schleswig-Holstein.",
+      "urls": [
+        "https://opentalk.eu/en/news/how-open-source-being-accepted-schleswig-holstein"
+      ],
+      "shortCitation": "(OpenTalk, 2026)",
+      "note": "Mitteilung eines beteiligten Unternehmens; vollständiger Bericht der Befragung nicht ausgewertet. 74 % nur als konkret zugeschriebene Angabe."
+    },
+    {
+      "id": "Q34",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "Deutsche Presse-Agentur (dpa). (2026, 6. Oktober). 49 Prozent sehen Open Source in Landesverwaltung positiv. T-Online.",
+      "urls": [
+        "https://www.t-online.de/region/kiel/id_101468602/49-prozent-sehen-open-source-in-landesverwaltung-positiv.html"
+      ],
+      "shortCitation": "(dpa, 2026)",
+      "firstCitation": "(Deutsche Presse-Agentur [dpa], 2026)",
+      "note": "Medienbericht zur Befragung; keine unabhängige Prüfung der Stichprobe."
+    },
+    {
+      "id": "Q35",
+      "category": "Fallstudie Schleswig-Holstein",
+      "reference": "move-online. (2026, 6. November). Open Source gemeinsam voranbringen.",
+      "urls": [
+        "https://www.move-online.de/k21-meldungen/open-source-gemeinsam-voranbringen/"
+      ],
+      "shortCitation": "(move-online, 2026)",
+      "note": "Zum 6. November 2026 war der vollständige Studienbericht laut Quelle nicht öffentlich zugänglich."
+    },
+    {
+      "id": "Q22",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Van Loon, A., & Toshkov, D. (2015). Adopting open source software in public administration: The importance of boundary spanners and political commitment. Government Information Quarterly, 32(2), 207–215.",
+      "urls": [
+        "https://www.dimiter.eu/Publications_files/OSS%20adoption%2015.html"
+      ],
+      "shortCitation": "(Van Loon & Toshkov, 2015)",
+      "note": "Im Paper anhand der Ergebniszusammenfassung ausgewertet."
+    },
+    {
+      "id": "Q36",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2022a). Digitalisierungsgesetz. Gesetz- und Verordnungsblatt für Schleswig-Holstein, Nr. 5, 14. April 2022, S. 285 ff. (§ 7 EGovG: S. 289).",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/IV/Service/GVOBl/GVOBl/2022/gvobl_5_2022.pdf?__blob=publicationFile&v=2#page=9",
+        "https://www.umwelt-online.de/regelwerk/allgemei/laender/sh/z22_0285.htm"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2022a)",
+      "note": "Historischer Rechtsstand 2022; kein Nachweis des Rechtsstands Ende 2026. Alternativfundstelle aus Paper."
+    },
+    {
+      "id": "Q37",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "CDU Schleswig-Holstein & Bündnis 90/Die Grünen Schleswig-Holstein. (2022, 22. Juni). Koalitionsvertrag 2022–2027, Abschnitt Digitale Souveränität.",
+      "urls": [
+        "https://www.cdu-sh.de/sites/www.cdu-sh.de/files/koalitionsvertrag_2022-2027_.pdf#page=217"
+      ],
+      "shortCitation": "(CDU Schleswig-Holstein & Bündnis 90/Die Grünen Schleswig-Holstein, 2022)",
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft."
+    },
+    {
+      "id": "Q38",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "FDP-Landtagsfraktion Schleswig-Holstein. (2025, 24. September). Bernd Buchholz zu TOP 39A: Die Verantwortung für die Open Source-Umstellung liegt bei der Landesregierung. Schleswig-Holsteinischer Landtag.",
+      "urls": [
+        "https://www.landtag.ltsh.de/presseticker/2025-09-24-17-56-06-3ef5/",
+        "https://landtagsreden.de/sh/sitzung/20096"
+      ],
+      "shortCitation": "(FDP-Landtagsfraktion Schleswig-Holstein, 2025)",
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft. Ersatzfundstelle ist Sitzungsübersicht."
+    },
+    {
+      "id": "Q39",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Accenture. (2016, 7. April). Externe Untersuchung der IT der Landeshauptstadt München (LHM): Zwischenbericht (Version 1.1), S. 4–8.",
+      "urls": [
+        "https://interoperable-europe.ec.europa.eu/sites/default/files/document/2016-04/accenture_munchen.pdf"
+      ],
+      "shortCitation": "(Accenture, 2016)",
+      "note": "Zwischenbericht, kein Abschlussgutachten; nicht durchgängig im Volltext unabhängig überprüft."
+    },
+    {
+      "id": "Q40",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Landesregierung Schleswig-Holstein, Zentrales IT-Management SH. (2020). Standardrollen für Planung und Umsetzung von IT-Vorhaben/-Verfahren in der Landesverwaltung Schleswig-Holstein (Version 2.0), S. 8.",
+      "urls": [
+        "https://transparenz.schleswig-holstein.de/dataset/191f123e-f2cd-4316-a4ad-7d4dc70ad6fb/resource/5a18d098-adc8-49f5-ae8c-ab75d2f53e6e/download/cio-rv_standardrollen-itsh_v-2-0_20200301_barfrei_red5675053063867000137.pdf"
+      ],
+      "shortCitation": "(Landesregierung Schleswig-Holstein, Zentrales IT-Management SH, 2020)",
+      "note": ""
+    },
+    {
+      "id": "Q41",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2023b, 3. November). Kontakt – Open-Source-Strategie Schleswig-Holstein.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Kontakt"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2023b)",
+      "note": ""
+    },
+    {
+      "id": "Q42",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2023a, September). Digitalstrategie Schleswig-Holstein (Kap. 5.1–5.2).",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/digitalisierung-zukunftsthema/Digitale-Verwaltung/digitalstrategie/_documents/digitalstrategie_barrierefrei.pdf?__blob=publicationFile&v=4"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2023a)",
+      "note": "Strategie 2023 laut Endfassung; URL mit Funktions-/Versionsparametern belassen. Nicht mit Q59 verwechseln."
+    },
+    {
+      "id": "Q43",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2026b, 19. März). Minister Schrödter zum Digitalisierungsbeschleunigungsgesetz: Ziel ist eine moderne, digitalisierte Verwaltung.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260319_digitalisierungsbeschleunigungsgesetz"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026b)",
+      "note": "Gesetzesvorhaben, nicht geltendes Recht."
+    },
+    {
+      "id": "Q44",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2022b). Linux-Arbeitsplatz für die öffentliche Verwaltung, S. 63–66, 90–93.",
+      "urls": [
+        "https://www.schleswig-holstein.de/mm/downloads/LinuxArbeitsplatz/ZIT_LINUX_Studie_2022_WEB_barrierefrei.pdf"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2022b)",
+      "note": "Nicht durchgängig im Volltext unabhängig überprüft; Empfehlungen und Zielarchitektur, keine Erfolgsevaluation."
+    },
+    {
+      "id": "Q45",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Schleswig-Holsteinischer Landtag. (2025b, 7. Oktober). Datenschutz im Rahmen der Umstellung auf Open Source (Drucksache 20/3628). Anlage: Dataport (2025, 15. August), Abschlussbericht zum Sicherheitsvorfall.",
+      "urls": [
+        "https://www.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03628.pdf",
+        "https://e-lissh.landtag.ltsh.de/infothek/wahl20/drucks/03600/drucksache-20-03628.pdf"
+      ],
+      "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025b)",
+      "note": "Parlamentarische Antwort und beigefügter Dataport-Abschlussbericht. Seitenangabe zur Anlage separat kennzeichnen."
+    },
+    {
+      "id": "Q46",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Schleswig-Holsteinischer Landtag. (2025a). Fehler im Rahmen der Migration, Umdruck 20/5107.",
+      "urls": [
+        "https://www.landtag.ltsh.de/infothek/wahl20/umdrucke/05100/umdruck-20-05107.pdf",
+        "https://e-lissh.landtag.ltsh.de/infothek/wahl20/umdrucke/05100/umdruck-20-05107.pdf"
+      ],
+      "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025a)",
+      "note": "Parlamentarische Unterlage; keine externe Veröffentlichung von Bürgerdaten belegt."
+    },
+    {
+      "id": "Q47",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Brenner, W., Brenner, B., & van Giffen, B. (2026, 19. Juni). Interview with Dirk Schrödter and Volker Pötzsch on “Digital Sovereignty: A Question of National Security?” Business & Information Systems Engineering.",
+      "urls": [
+        "https://doi.org/10.1007/s12599-026-01006-z"
+      ],
+      "shortCitation": "(Brenner et al., 2026)",
+      "note": "Interview mit Minister und Bundeswehrgeneral; für SH relevante Aussagen von Schrödter, keine unabhängige Projektevaluation."
+    },
+    {
+      "id": "Q48",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2024, 22. Februar). Säulen des digital souveränen Open-Source-Arbeitsplatzes.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Projekt/projekte"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2024)",
+      "note": ""
+    },
+    {
+      "id": "Q49",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Rossi, B., Russo, B., & Succi, G. (2012). Adoption of free/libre open source software in public organizations: Factors of impact. Information Technology & People, 25(2), 156–187.",
+      "urls": [
+        "https://doi.org/10.1108/09593841211232677",
+        "https://www.muni.cz/en/research/publications/1202159"
+      ],
+      "shortCitation": "(Rossi et al., 2012)",
+      "note": "Im Paper anhand der Ergebniszusammenfassung ausgewertet."
+    },
+    {
+      "id": "Q50",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Rojas, M., & Polzer, T. (2012). Kann der öffentliche Sektor mit Open-Source-Software Einsparungen erzielen? In H. Fritzlar, A. Huber & A. Rudl (Hrsg.), Open Source im öffentlichen Sektor: flexibler, sicherer, günstiger. Was der öffentliche Sektor von dem Zukunftstrend lernen kann (S. 53–63). Verlag Werner Hülsbusch. (Sekundärwiedergabe der Unilog-Studie).",
+      "urls": [
+        "https://opensaar.de/wp-content/uploads/Fritzlar-Huber-Rudl-2012-Open-Source-im-Public-Sector-192S.pdf"
+      ],
+      "shortCitation": "(Rojas & Polzer, 2012)",
+      "note": "Sekundärwiedergabe der Unilog-Studie (Original nicht verfügbar); historische Prognosen, keine Ist-Kosten."
+    },
+    {
+      "id": "Q51",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Dobusch, L. (2008a). Escaping path dependency: Adoption of network effect technologies as organisational innovation [Konferenzmanuskript]. Wissenschaftliche Kommission Organisation, 21.–22. Februar 2008, S. 13–14.",
+      "urls": [
+        "https://www.wiwiss.fu-berlin.de/forschung/pfadkolleg/Archiv/_NEU_Veranstaltungen/konferenzen/conference2008/conference_papers/Dobusch.pdf"
+      ],
+      "shortCitation": "(Dobusch, 2008a)",
+      "note": ""
+    },
+    {
+      "id": "Q52",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Schleswig-Holsteinischer Landtag. (2025c, 19. Oktober). Antworten der Landesregierung zu den Fragen der Fraktionen zum Haushaltsentwurf 2026, Epl. 14 sowie Kap. 1614 (Umdruck 20/5418), S. 42.",
+      "urls": [
+        "https://www.landtag.ltsh.de/infothek/wahl20/umdrucke/05400/umdruck-20-05418.pdf",
+        "https://e-lissh.landtag.ltsh.de/infothek/wahl20/umdrucke/05400/umdruck-20-05418.pdf"
+      ],
+      "shortCitation": "(Schleswig-Holsteinischer Landtag, 2025c)",
+      "note": "Haushaltsansätze, keine tatsächlichen Ausgaben; beide inkl. Betrieb und Weiterentwicklung."
+    },
+    {
+      "id": "Q53",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2026e, 3. September). Gelebte Kooperation: Mecklenburg-Vorpommern und Schleswig-Holstein stärken die digitale Souveränität.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/cds/260903_zusammenarbeit_mv_souveraenitaet"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026e)",
+      "note": "Kooperationsmeldung; kein Wirksamkeitsnachweis."
+    },
+    {
+      "id": "Q54",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2026g, 22. September). Kooperation für eine digitale Verwaltung.",
+      "urls": [
+        "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/III/260922_cds_zusammenarbeit_thueringen"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026g)",
+      "note": "Kooperationsmeldung; kein Wirksamkeitsnachweis."
+    },
+    {
+      "id": "Q55",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Europäische Kommission, Open Source Observatory. (2026). Updated OSOR Handbook published.",
+      "urls": [
+        "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/updated-osor-handbook-published",
+        "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/reports-and-guidelines"
+      ],
+      "shortCitation": "(Europäische Kommission, Open Source Observatory, 2026)",
+      "note": "Im Paper anhand von Übersichten ausgewertet."
+    },
+    {
+      "id": "Q56",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Schleswig-Holsteinischer Landtag. (2026c, 3. Dezember). Entwurf eines Gesetzes zur Beschleunigung der Digitalisierung: Bericht und Beschlussempfehlung (Drucksache 20/5030).",
+      "urls": [
+        "https://sh.parlamente.org/drucksache/20/5030",
+        "https://e-lissh.landtag.ltsh.de/infothek/wahl20/drucks/05000/drucksache-20-05030.pdf"
+      ],
+      "shortCitation": "(Schleswig-Holsteinischer Landtag, 2026c)",
+      "note": "Beschlussempfehlung, nicht endgültiger Gesetzesbeschluss."
+    },
+    {
+      "id": "Q57",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Schleswig-Holsteinischer Landtag. (2026a). Entwurf eines Gesetzes zur Beschleunigung der Digitalisierung (Digitalisierungsbeschleunigungsgesetz; Drucksache 20/4202).",
+      "urls": [
+        "https://www.landtag.ltsh.de/infothek/wahl20/drucks/04200/drucksache-20-04202.pdf"
+      ],
+      "shortCitation": "(Schleswig-Holsteinischer Landtag, 2026a)",
+      "note": "Gesetzentwurf, nicht geltendes Recht."
+    },
+    {
+      "id": "Q58",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Schleswig-Holsteinischer Landtag. (2026b, 5. Januar). Microsoft Office in der Landesverwaltung: Deinstallation, Neu-Lizenzierungsrate und Weiterentwicklung von Open Source Lösungen (Drucksache 20/3911), S. 2, 5.",
+      "urls": [
+        "https://www.landtag.ltsh.de/infothek/wahl20/drucks/03900/drucksache-20-03911.pdf"
+      ],
+      "shortCitation": "(Schleswig-Holsteinischer Landtag, 2026b)",
+      "note": "5.042 im Oktober 2025; alle späteren Werte sind damalige Planwerte."
+    },
+    {
+      "id": "Q59",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Land Schleswig-Holstein. (2026a). Digitalstrategie Schleswig-Holstein 2026: Digitale Verwaltung. Gesellschaftliche Wirkung. S. 70.",
+      "urls": [
+        "https://transparenz.schleswig-holstein.de/dataset/a3d36fe5-ac75-4802-820e-ca21155faa8e/resource/77348203-5e32-43de-b189-331b4f97bc4c/download/digitalstrategiesh2026.pdf"
+      ],
+      "shortCitation": "(Land Schleswig-Holstein, 2026a)",
+      "note": "Digitalstrategie 2026; geplante Steuerungsstruktur, keine Wirkungsevaluation."
+    },
+    {
+      "id": "Q60",
+      "category": "Vergleichende Analyse: Politik, Governance und Transformation",
+      "reference": "Cooper, R. G. (1990). Stage-gate systems: A new tool for managing new products. Business Horizons, 33(3), 44–54.",
+      "urls": [
+        "https://doi.org/10.1016/0007-6813(90)90040-I"
+      ],
+      "shortCitation": "(Cooper, 1990)",
+      "note": "Grundlage der Stage-Gate-Logik; konkreter Blueprint ist eigene konzeptionelle Ableitung."
+    }
+  ]
+}

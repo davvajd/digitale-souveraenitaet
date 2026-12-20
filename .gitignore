@@ -1,0 +1,35 @@
+# Abhängigkeiten
+node_modules/
+
+# Build-Zwischenstände (standalone/index.html bleibt bewusst im Repository)
+dist/
+.vite/
+*.tsbuildinfo
+
+# Sicherungen
+_backup*/
+backup*/
+*.bak
+
+# Lokale Geheimnisse
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.claude/settings.local.json
+
+# Testausgaben und Logs
+test-results/
+playwright-report/
+*.log
+
+# System und Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

@@ -1,0 +1,43 @@
+:root {
+  /* Terminal-Thema: Farben angelehnt an die freie Tango-Palette (GNOME-Terminal) */
+  --bg: #16191a;
+  --bg-2: #1b1f20;
+  --surface: #1f2426;
+  --surface-2: #2a3033;
+  --line: #3a4245;
+  --line-2: #555d60;
+  --faint: #8d938f;
+  --text: #eeeeec;
+  --muted: #babdb6;
+  --chrome: #24292b;
+
+  --risk: #f2665a;
+  --muc: #79a6d9;
+  --sh: #34e2e2;
+  --challenge: #fcaf3e;
+  --results: #8ae234;
+  --model: #c39bd3;
+  --model-dim: #5c3566;
+  --model-2: #fce94f;
+
+  --display: 'Instrument Sans', system-ui, 'Segoe UI', sans-serif;
+  --sans: 'Instrument Sans', system-ui, 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'DejaVu Sans Mono', monospace;
+
+  /* Alle Maße der Bühne hängen an einer Einheit: Breite UND Höhe begrenzen sie gemeinsam. */
+  --u: clamp(10.6px, min(1vw, 1.74vh), 25px);
+  --fs-xs: max(12.5px, calc(0.86 * var(--u)));
+  --fs-s: max(13px, calc(0.98 * var(--u)));
+  --fs-b: max(14.5px, calc(1.2 * var(--u)));
+  --fs-l: calc(1.42 * var(--u));
+  --r: 6px;
+  --rad: 6px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+[data-accent='risk'] { --a: var(--risk); }
+[data-accent='projects'], [data-accent='muc'], [data-case='muc'] { --a: var(--muc); }
+[data-accent='sh'], [data-case='sh'] { --a: var(--sh); }
+[data-accent='challenge'] { --a: var(--challenge); }
+[data-accent='results'] { --a: var(--results); }
+[data-accent='model'] { --a: var(--model); }
+[data-accent='text'] { --a: var(--text); }
